@@ -1,0 +1,13 @@
+node_modules
+.turbo
+dist
+.next
+.env
+.env.local
+.env.production
+.env.development
+*.log
+android
+ios
+# But allow Fastlane configuration in apps/mobile/ios
+!apps/mobile/ios/
